@@ -1,6 +1,3 @@
--- Neo-tree is a Neovim plugin to browse the file system
--- https://github.com/nvim-neo-tree/neo-tree.nvim
-
 return {
   'nvim-neo-tree/neo-tree.nvim',
   version = '*',
@@ -16,6 +13,7 @@ return {
   opts = {
     enable_git_status = false,
     filesystem = {
+      use_libuv_file_watcher = true,
       hijack_netrw_behavior = 'open_default',
       window = {
         width = 28,
